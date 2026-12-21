@@ -1,0 +1,6 @@
+1. The dataset contains 12,000 flight records across 110 unique routes from 2024-01-01 to 2025-12-31.
+2. Overall revenue is 13,266,296,033.52, operating cost is 9,556,168,689.64, and total profit is 3,710,127,343.88.
+3. The highest total-profit route is DEL-SYD, generating 108,389,468.82 total profit.
+4. 15 routes have negative average profit; the weakest average-profit route is DEL-SIN (-1,117,889.58 per flight).
+5. Overall seat occupancy is 77.52%; review routes with low occupancy to improve capacity utilization.
+6. Domestic and international profitability, average duration and occupancy can be compared in the RouteType sheet.
